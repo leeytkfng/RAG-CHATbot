@@ -1,0 +1,10 @@
+.streamlit/secrets.toml
+.env
+venv/
+.venv/
+__pycache__/
+*.gguf
+*.docx
+*.csv
+*.pdf
+.DS_Store

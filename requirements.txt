@@ -1,0 +1,15 @@
+streamlit==1.45.1
+langserve[all]==0.3.1
+langchain-core>=0.3.79,<0.4
+langchain-community==0.3.27
+langchain-huggingface==0.3.1
+langchain-text-splitters==0.3.9
+pydantic>=2.7,<3
+sentence-transformers>=3,<5
+transformers>=4.41,<5
+huggingface-hub>=0.33.4,<1
+faiss-cpu
+pypdf
+docx2txt
+tiktoken
+requests
